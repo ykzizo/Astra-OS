@@ -1,6 +1,6 @@
 # AstraOS
 
-OS development project
+OS development project - Based on Arch Linux
 
 AstraOS is a personal operating system project currently in its early stages of development.
 
