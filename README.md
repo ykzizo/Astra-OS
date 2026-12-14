@@ -1,6 +1,6 @@
-# Astra-OS
-OS development project
 # AstraOS
+
+OS development project
 
 AstraOS is a personal operating system project currently in its early stages of development.
 
