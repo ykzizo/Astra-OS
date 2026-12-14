@@ -24,4 +24,6 @@ This project is being developed independently as a way to learn more about syste
 
 ---
 
+https://discord.gg/fB2jTbcpxU
+
 AstraOS
